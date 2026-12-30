@@ -8,7 +8,8 @@ Software:
 - search-index: https://framagit.org/framasoft/peertube/search-index (own fork https://framagit.org/u2be/search-u2be-ovh)
 - instances-peertube: https://framagit.org/framasoft/peertube/instances-peertube
 preped:
-- DNS: 
+- DNS:
+```
   pex.u2be.ovh.   3600    IN      A       51.89.217.5
   pex.u2be.ovh.   3600    IN      AAAA    2001:41d0:800:2d05::10
   pex.u2be.ovh.   86400   IN      TXT     "PeerTube content discovery and Exchange. (Search index)"
@@ -38,6 +39,7 @@ Peertube runs in u2be, database in database, redis and meilisearch on @bifrost a
 @bifrost:~$ sudo systemctl is-active redis-server.service meilisearch.service
 active
 active
+```
 
 Goal, keep peertube as is, but change the `Automatically follow platforms of a public index` + `Search index URL` to use the self driven versions to only support those who actually using PeerTube as a fediverse based video hosts, this limits existing hosts from ~1600 on https://instances.joinpeertube.org/api/v1/instances/hosts to less than 100, whom truly open to federate|peer among all, then there is a huge on counted number who only supports the follow only track, and lastly a not insignificant number that are all me me me me only...
 Concept: support those who using the open source to help promote them and help building a network or community that are rooted in the federated idea, and leave the ignorant to them self, instances.joinpeertube.org are to promote the software, I like to promote the fediverse approach of the p2p|torrent based steaming software.
